@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 780" width="960" height="780" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#854d0e"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="780" rx="12" fill="#0d1117"/>
+  <text x="480" y="30" text-anchor="middle" fill="#f0f6fc" font-size="17" font-weight="700" font-family="system-ui, sans-serif">TL631 PRO — Laptop Adapters (MINI PCIe, A-DEBUG &amp; FFC Direction)</text>
+
+  <rect x="18" y="48" width="454" height="362" rx="8" fill="#111827" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="18" y="48" width="454" height="28" rx="8" fill="#1e3a8a"/>
+  <rect x="18" y="66" width="454" height="10" fill="#1e3a8a"/>
+  <text x="245.0" y="67" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" font-family="system-ui, sans-serif">MINI PCIe Conversion Card (Compal / Quanta / Acer / Lenovo)</text>
+  <rect x="48" y="106" width="204" height="172" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- 06 MINI PCIe Gold Edge -->
+  <rect x="82" y="88" width="134" height="22" rx="2" fill="#cbd5e1"/>
+  <rect x="86" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="94" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="102" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="110" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="118" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="126" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="134" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="142" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="150" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="158" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="166" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="174" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="182" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="190" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="198" y="90" width="5" height="16" fill="url(#gold)"/>
+  <rect x="206" y="90" width="5" height="16" fill="url(#gold)"/>
+  <!-- 01 EC DEBUG 4-pin white socket -->
+  <rect x="52" y="148" width="22" height="72" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="63" y="188" text-anchor="middle" fill="#78350f" font-size="8" font-weight="700" transform="rotate(-90 63 188)">EC-DEBUG</text>
+  <!-- 03 Pin Header (TL611 LPC2) -->
+  <rect x="86" y="132" width="74" height="24" rx="2" fill="#1e293b"/>
+  <circle cx="95" cy="139" r="2.3" fill="#e2e8f0"/>
+  <circle cx="95" cy="149" r="2.3" fill="#e2e8f0"/>
+  <circle cx="109" cy="139" r="2.3" fill="#e2e8f0"/>
+  <circle cx="109" cy="149" r="2.3" fill="#e2e8f0"/>
+  <circle cx="123" cy="139" r="2.3" fill="#e2e8f0"/>
+  <circle cx="123" cy="149" r="2.3" fill="#e2e8f0"/>
+  <circle cx="137" cy="139" r="2.3" fill="#e2e8f0"/>
+  <circle cx="137" cy="149" r="2.3" fill="#e2e8f0"/>
+  <circle cx="151" cy="139" r="2.3" fill="#e2e8f0"/>
+  <circle cx="151" cy="149" r="2.3" fill="#e2e8f0"/>
+  <text x="123" y="169" text-anchor="middle" fill="#1e293b" font-size="8" font-weight="700">TL611 LPC2</text>
+  <!-- 02 FPC Socket (TL611 LPC3) -->
+  <rect x="86" y="198" width="74" height="22" rx="2" fill="#334155" stroke="#0f172a" stroke-width="1"/>
+  <text x="123" y="233" text-anchor="middle" fill="#1e293b" font-size="8" font-weight="700">TL611 LPC3</text>
+  <!-- 04 Solder Pads & 05 Test Points (clean right zone x=174..246) -->
+  <text x="234" y="132" text-anchor="end" fill="#dc2626" font-size="7.5" font-weight="700">MOBO_LED</text>
+  <circle cx="242" cy="129" r="3.5" fill="#ef4444"/>
+  <text x="246" y="152" text-anchor="end" fill="#334155" font-size="7.5">SMB DATA/CLK</text>
+  <text x="246" y="164" text-anchor="end" fill="#334155" font-size="7.5">WAKE/RST/GND</text>
+  <text x="246" y="206" text-anchor="end" fill="#0f172a" font-size="7.5" font-weight="700">AD0-3 / VCC</text>
+  <text x="246" y="218" text-anchor="end" fill="#0f172a" font-size="7.5" font-weight="700">GND / CLK / FR</text>
+  <circle cx="42" cy="184" r="10" fill="#dc2626"/><text x="42" y="188" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">01</text>
+  <circle cx="123" cy="252" r="10" fill="#dc2626"/><text x="123" y="256" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">02</text>
+  <circle cx="123" cy="118" r="10" fill="#dc2626"/><text x="123" y="122" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">03</text>
+  <circle cx="260" cy="212" r="10" fill="#dc2626"/><text x="260" y="216" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">04</text>
+  <circle cx="260" cy="156" r="10" fill="#dc2626"/><text x="260" y="160" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">05</text>
+  <circle cx="260" cy="126" r="10" fill="#dc2626"/><text x="260" y="130" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">06</text>
+
+  <text x="280" y="106" fill="#93c5fd" font-size="11" font-weight="700" font-family="system-ui, sans-serif">Adapter Pinouts &amp; Rules:</text>
+  <text x="280" y="128" fill="#e2e8f0" font-size="10" font-family="system-ui, sans-serif">01: EC-DEBUG (Laptop EC)</text>
+  <text x="280" y="146" fill="#e2e8f0" font-size="10" font-family="system-ui, sans-serif">02: LPC3 FPC Socket</text>
+  <text x="280" y="164" fill="#e2e8f0" font-size="10" font-family="system-ui, sans-serif">03: LPC1 Pin Header</text>
+  <text x="280" y="182" fill="#e2e8f0" font-size="10" font-family="system-ui, sans-serif">04: AD0-3,VCC,GND,CLK,FR</text>
+  <text x="280" y="200" fill="#e2e8f0" font-size="10" font-family="system-ui, sans-serif">05: SMB/WAKE/RST Probes</text>
+  <text x="280" y="218" fill="#e2e8f0" font-size="10" font-family="system-ui, sans-serif">06: MOBO_LED Power</text>
+
+  <rect x="34" y="294" width="422" height="102" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="46" y="316" fill="#fde047" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">CRITICAL: Use Pin Header (03) OR FPC (02) — NEVER Both!</text>
+  <text x="46" y="334" fill="#cbd5e1" font-size="10" font-family="system-ui, sans-serif">Connecting both causes signal buffering and false POST codes.</text>
+  <text x="46" y="358" fill="#93c5fd" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">EC-DEBUG 4-Pin (Compal/Laptop):  1: GND | 2: EC CLK | 3: EC DATA | 4: VCC3</text>
+  <text x="46" y="378" fill="#94a3b8" font-size="9.5" font-family="system-ui, sans-serif">Note: Mini PCIe slot must have LPC/EC bus routed by laptop OEM.</text>
+  <rect x="488" y="48" width="454" height="362" rx="8" fill="#111827" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="488" y="48" width="454" height="28" rx="8" fill="#374151"/>
+  <rect x="488" y="66" width="454" height="10" fill="#374151"/>
+  <text x="715.0" y="67" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" font-family="system-ui, sans-serif">A-DEBUG Adapter (Apple MacBook Logic Boards)</text>
+  <!-- Front side -->
+  <rect x="512" y="96" width="190" height="114" rx="6" fill="#1f293b" stroke="#64748b" stroke-width="1.2"/>
+  <text x="607" y="114" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700">FRONT (Free Socket)</text>
+  <rect x="530" y="124" width="154" height="32" rx="2" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="607" y="144" text-anchor="middle" fill="#0f172a" font-size="9.5" font-weight="700">01 Free Positioning Socket</text>
+  <rect x="550" y="168" width="114" height="24" rx="2" fill="#334155"/>
+  <text x="607" y="184" text-anchor="middle" fill="#f8fafc" font-size="9">02 FPC Front (▲ Pin 1)</text>
+
+  <!-- Back side -->
+  <rect x="724" y="96" width="196" height="114" rx="6" fill="#1f293b" stroke="#64748b" stroke-width="1.2"/>
+  <text x="822" y="114" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700">BACK (Keyed Socket)</text>
+  <rect x="742" y="124" width="160" height="32" rx="2" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="822" y="144" text-anchor="middle" fill="#0f172a" font-size="9.5" font-weight="700">03 Positioning Socket</text>
+  <rect x="762" y="168" width="120" height="24" rx="2" fill="#334155"/>
+  <text x="822" y="184" text-anchor="middle" fill="#f8fafc" font-size="9">04 FPC Bottom (▲ Pin 1)</text>
+
+  <rect x="508" y="226" width="414" height="170" rx="6" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/>
+  <text x="522" y="250" fill="#f8fafc" font-size="11" font-weight="700" font-family="system-ui, sans-serif">Apple Logic Board Connection Guide:</text>
+  <text x="522" y="272" fill="#cbd5e1" font-size="10" font-family="system-ui, sans-serif">1. Identify whether the MacBook debug plug is keyed (positioning)</text>
+  <text x="522" y="288" fill="#cbd5e1" font-size="10" font-family="system-ui, sans-serif">   or unkeyed (free positioning) via schematic / Pin-1 measurement.</text>
+  <text x="522" y="308" fill="#cbd5e1" font-size="10" font-family="system-ui, sans-serif">2. Connect matching A-DEBUG side to Apple board, then link A-DEBUG</text>
+  <text x="522" y="324" fill="#cbd5e1" font-size="10" font-family="system-ui, sans-serif">   FPC to TL631 PRO LPC1 (via 2.0mm expansion module LPC3).</text>
+  <text x="522" y="352" fill="#fca5a5" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">WARNING: Reverse or forced insertion fractures the fragile</text>
+  <text x="522" y="370" fill="#fca5a5" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">fine-pitch Apple board connector!</text>
+  <rect x="18" y="424" width="924" height="334" rx="8" fill="#111827" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="18" y="424" width="924" height="28" rx="8" fill="#065f46"/>
+  <rect x="18" y="442" width="924" height="10" fill="#065f46"/>
+  <text x="480.0" y="443" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700" font-family="system-ui, sans-serif">FFC Ribbon Cable Orientation (ASUS Laptop DEBUG-CON &amp; 2.0 mm Module LPC3)</text>
+  <rect x="36" y="470" width="430" height="268" rx="6" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="251" y="494" text-anchor="middle" fill="#6ee7b7" font-size="12.5" font-weight="800" font-family="system-ui, sans-serif">Same-Direction FFC (同向排线)</text>
+  <!-- Top view (both ends blue tab) -->
+  <rect x="76" y="514" width="350" height="44" rx="2" fill="#f8fafc" stroke="#94a3b8"/>
+  <rect x="76" y="514" width="36" height="44" fill="#2563eb"/>
+  <rect x="390" y="514" width="36" height="44" fill="#2563eb"/>
+  <text x="251" y="540" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">FRONT: Blue Stiffener Tabs on Both Ends</text>
+  <!-- Bottom view (both ends gold contacts) -->
+  <rect x="76" y="572" width="350" height="44" rx="2" fill="#e2e8f0" stroke="#94a3b8"/>
+  <rect x="76" y="572" width="32" height="44" fill="#1e293b"/>
+  <rect x="394" y="572" width="32" height="44" fill="#1e293b"/>
+  <rect x="78" y="576.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="396" y="576.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="78" y="582.5" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="396" y="582.5" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="78" y="589.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="396" y="589.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="78" y="595.5" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="396" y="595.5" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="78" y="602.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="396" y="602.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="78" y="608.5" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="396" y="608.5" width="28" height="3.5" fill="url(#gold)"/>
+  <text x="251" y="598" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">BACK: Gold Contacts on Same Face</text>
+  <text x="56" y="646" fill="#e2e8f0" font-size="10.5" font-family="system-ui, sans-serif">• Used for: MINI PCIe conversion card, A-DEBUG module,</text>
+  <text x="56" y="666" fill="#e2e8f0" font-size="10.5" font-family="system-ui, sans-serif">  and ASUS notebooks with Back-side Pin-1 DEBUG-CON.</text>
+  <text x="56" y="694" fill="#6ee7b7" font-size="10" font-weight="700" font-family="system-ui, sans-serif">Align ▲ Pin-1 mark on LPC3 with Pin-1 on laptop DEBUG-CON.</text>
+  <rect x="494" y="470" width="430" height="268" rx="6" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="709" y="494" text-anchor="middle" fill="#fde047" font-size="12.5" font-weight="800" font-family="system-ui, sans-serif">Reverse-Direction FFC (反向排线)</text>
+  <!-- Top view (left gold, right blue) -->
+  <rect x="534" y="514" width="350" height="44" rx="2" fill="#f8fafc" stroke="#94a3b8"/>
+  <rect x="534" y="514" width="32" height="44" fill="#1e293b"/>
+  <rect x="848" y="514" width="36" height="44" fill="#2563eb"/>
+  <rect x="536" y="518.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="536" y="524.5" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="536" y="531.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="536" y="537.5" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="536" y="544.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="536" y="550.5" width="28" height="3.5" fill="url(#gold)"/>
+  <text x="709" y="540" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">FRONT: Gold Contacts Left / Blue Tab Right</text>
+  <!-- Bottom view (left blue, right gold) -->
+  <rect x="534" y="572" width="350" height="44" rx="2" fill="#e2e8f0" stroke="#94a3b8"/>
+  <rect x="534" y="572" width="36" height="44" fill="#2563eb"/>
+  <rect x="852" y="572" width="32" height="44" fill="#1e293b"/>
+  <rect x="854" y="576.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="854" y="582.5" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="854" y="589.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="854" y="595.5" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="854" y="602.0" width="28" height="3.5" fill="url(#gold)"/>
+  <rect x="854" y="608.5" width="28" height="3.5" fill="url(#gold)"/>
+  <text x="709" y="598" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">BACK: Blue Tab Left / Gold Contacts Right</text>
+  <text x="514" y="646" fill="#e2e8f0" font-size="10.5" font-family="system-ui, sans-serif">• Used ONLY for: ASUS notebook PCs with Front-facing</text>
+  <text x="514" y="666" fill="#e2e8f0" font-size="10.5" font-family="system-ui, sans-serif">  Pin-1 DEBUG-CON (opposite orientation from LPC3).</text>
+  <text x="514" y="694" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">Check ▲ Pin-1 direction before latching FFC tab!</text>
+</svg>

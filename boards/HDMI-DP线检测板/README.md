@@ -16,15 +16,6 @@ This board (**`HDMI/DP线检测板` / `DP/HDMI通断检测板`**) is a dedicated
 
 ![HDMI / DP Tester Top-Down PCB Layout](assets/hdmi-dp-pcb-top-down.svg)
 
-<details>
-<summary>View actual HDMI / DP Tester hardware photos (clean &amp; labeled)</summary>
-
-| Clean PCB Top View | Labeled Port Layout |
-| :---: | :---: |
-| ![Clean HDMI/DP PCB](assets/hdmi-dp-pcb-photo.jpg) | ![Labeled HDMI/DP PCB](assets/hdmi-dp-pcb-labeled.jpg) |
-
-</details>
-
 ### Port Inventory & Supported Combinations
 | Edge | Ports (Top-to-Bottom / Left-to-Right) |
 | :--- | :--- |

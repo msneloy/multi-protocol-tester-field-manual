@@ -15,13 +15,6 @@ The diagram below reflects the physical port and LED matrix layout on the **V2Pr
 
 ![V2Pro Top-Down PCB Layout](assets/v2pro-pcb-top-down.svg)
 
-<details>
-<summary>View actual V2Pro hardware reference photo</summary>
-
-![V2Pro Hardware Reference Photo](assets/v2pro-pcb-photo.jpg)
-
-</details>
-
 ### Port Inventory
 | Edge | Ports (Top-to-Bottom / Left-to-Right) |
 | :--- | :--- |

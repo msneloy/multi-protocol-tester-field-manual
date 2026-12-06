@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 760" width="960" height="760" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#854d0e"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="960" height="760" rx="12" fill="#0d1117"/>
+  <text x="480" y="32" text-anchor="middle" fill="#f0f6fc" font-size="17" font-weight="700" font-family="system-ui, -apple-system, sans-serif">TL631 PRO Motherboard &amp; Laptop Connection Architecture</text>
+
+  <!-- PCB Shape -->
+  <path d="M 330 132 L 450 132 L 450 200 L 470 200 L 470 150 L 520 150 L 520 200 L 660 200 L 660 155 L 685 155 L 685 200 L 740 200 L 740 540 L 725 540 L 725 605 L 642 605 L 642 572 L 628 572 L 628 605 L 235 605 L 235 540 L 220 540 L 220 200 L 330 200 Z"
+        fill="#18181b" stroke="#3f3f46" stroke-width="2.5"/>
+
+  <!-- 13 Mounting / Lanyard Eyelet -->
+  <circle cx="495" cy="172" r="9" fill="#0d1117" stroke="#d4d4d8" stroke-width="2.5"/>
+
+  <!-- 04 PCIe x1 Gold Fingers (Top-Left Tab) -->
+  <rect x="330" y="132" width="44" height="58" rx="2" fill="#27272a"/>
+  <rect x="386" y="132" width="64" height="58" rx="2" fill="#27272a"/>
+  <rect x="333.0" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="339.5" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="346.0" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="352.5" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="359.0" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="365.5" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="389.0" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="395.6" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="402.2" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="408.8" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="415.4" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="422.0" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="428.6" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="435.2" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="441.8" y="134.0" width="4.2" height="46.0" rx="1" fill="url(#gold)"/>
+  <rect x="240.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="248.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="256.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="264.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="272.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="280.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="288.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="296.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="304.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="312.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="320.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="328.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="336.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="344.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="352.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="360.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="368.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="376.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="384.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="392.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="400.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="408.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="416.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="424.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="432.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="440.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="448.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="456.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="464.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="472.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="480.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="488.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="496.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="504.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="512.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="520.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="528.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="536.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="544.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="552.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="560.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="568.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="576.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="584.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="592.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="600.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="608.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="616.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="646.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="654.2" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="662.4" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="670.6" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="678.8" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="687.0" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="695.2" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="703.4" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="711.6" y="554.0" width="5.0" height="48.0" rx="1" fill="url(#gold)"/>
+  <rect x="166" y="346" width="54" height="120" rx="3" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="198" y="360" width="22" height="7" rx="1" fill="#cbd5e1"/>
+  <rect x="198" y="382" width="22" height="7" rx="1" fill="#cbd5e1"/>
+  <rect x="198" y="404" width="22" height="7" rx="1" fill="#cbd5e1"/>
+  <rect x="198" y="426" width="22" height="7" rx="1" fill="#cbd5e1"/>
+  <rect x="198" y="448" width="22" height="7" rx="1" fill="#cbd5e1"/>
+  <text x="234" y="410" fill="#e2e8f0" font-size="13" font-weight="700" transform="rotate(-90 234 410)">LPC1</text>
+  <rect x="740" y="330" width="60" height="144" rx="3" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="740" y="344" width="22" height="8" rx="1" fill="#cbd5e1"/>
+  <rect x="740" y="370" width="22" height="8" rx="1" fill="#cbd5e1"/>
+  <rect x="740" y="396" width="22" height="8" rx="1" fill="#cbd5e1"/>
+  <rect x="740" y="422" width="22" height="8" rx="1" fill="#cbd5e1"/>
+  <rect x="740" y="448" width="22" height="8" rx="1" fill="#cbd5e1"/>
+  <text x="726" y="405" fill="#e2e8f0" font-size="13" font-weight="700" transform="rotate(-90 726 405)">LPC2</text>
+  <rect x="268" y="242" width="128" height="128" rx="4" fill="#27272a" stroke="#52525b" stroke-width="1.5"/>
+  <text x="332" y="295" text-anchor="middle" fill="#a1a1aa" font-size="17" font-weight="800">ITE</text>
+  <text x="332" y="316" text-anchor="middle" fill="#71717a" font-size="11">IT8892E</text>
+  <text x="332" y="331" text-anchor="middle" fill="#71717a" font-size="10">PCIe-PCI</text>
+  <rect x="276.0" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="276.0" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="283.2" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="283.2" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="290.4" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="290.4" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="297.6" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="297.6" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="304.8" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="304.8" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="312.0" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="312.0" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="319.2" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="319.2" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="326.4" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="326.4" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="333.6" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="333.6" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="340.8" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="340.8" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="348.0" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="348.0" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="355.2" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="355.2" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="362.4" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="362.4" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="369.6" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="369.6" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="376.8" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="376.8" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="384.0" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="384.0" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="556" y="242" width="128" height="128" rx="4" fill="#27272a" stroke="#52525b" stroke-width="1.5"/>
+  <text x="620" y="294" text-anchor="middle" fill="#a1a1aa" font-size="15" font-weight="800">Actel</text>
+  <text x="620" y="313" text-anchor="middle" fill="#71717a" font-size="11">ProASIC3</text>
+  <text x="620" y="328" text-anchor="middle" fill="#71717a" font-size="10">A3P060</text>
+  <rect x="564.0" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="564.0" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="571.2" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="571.2" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="578.4" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="578.4" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="585.6" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="585.6" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="592.8" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="592.8" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="600.0" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="600.0" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="607.2" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="607.2" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="614.4" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="614.4" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="621.6" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="621.6" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="628.8" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="628.8" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="636.0" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="636.0" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="643.2" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="643.2" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="650.4" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="650.4" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="657.6" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="657.6" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="664.8" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="664.8" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="672.0" y="236" width="3.5" height="6" fill="#d4d4d8"/>
+  <rect x="672.0" y="370" width="3.5" height="6" fill="#d4d4d8"/>
+  <text x="332" y="424" text-anchor="middle" fill="#e4e4e7" font-size="14" font-weight="800">TL631 PRO</text>
+  <text x="332" y="454" text-anchor="middle" fill="#a1a1aa" font-size="11" font-weight="700">UEFI BIOS DEBUG ELF</text>
+  <text x="332" y="528" text-anchor="middle" fill="#e4e4e7" font-size="12" font-weight="700">Multi-Purpose Debug Card</text>
+  <text x="583" y="404" text-anchor="middle" fill="#e4e4e7" font-size="11.5" font-weight="700">POST LED</text>
+  <text x="480" y="394" text-anchor="middle" fill="#cbd5e1" font-size="11" font-weight="700">EZ Debug LED</text>
+  <text x="468" y="256" text-anchor="end" fill="#e4e4e7" font-size="10.5" font-weight="700">3VSB</text>
+  <rect x="476" y="247" width="18" height="10" rx="2" fill="#22c55e" filter="url(#glow)"/>
+  <text x="468" y="276" text-anchor="end" fill="#e4e4e7" font-size="10.5" font-weight="700">RST</text>
+  <rect x="476" y="267" width="18" height="10" rx="2" fill="#f59e0b" filter="url(#glow)"/>
+  <text x="468" y="296" text-anchor="end" fill="#e4e4e7" font-size="10.5" font-weight="700">CPU</text>
+  <rect x="476" y="287" width="18" height="10" rx="2" fill="#ef4444" filter="url(#glow)"/>
+  <text x="468" y="316" text-anchor="end" fill="#e4e4e7" font-size="10.5" font-weight="700">DRAM</text>
+  <rect x="476" y="307" width="18" height="10" rx="2" fill="#ef4444" filter="url(#glow)"/>
+  <text x="468" y="336" text-anchor="end" fill="#e4e4e7" font-size="10.5" font-weight="700">VGA</text>
+  <rect x="476" y="327" width="18" height="10" rx="2" fill="#ef4444" filter="url(#glow)"/>
+  <text x="468" y="356" text-anchor="end" fill="#e4e4e7" font-size="10.5" font-weight="700">PCH</text>
+  <rect x="476" y="347" width="18" height="10" rx="2" fill="#ef4444" filter="url(#glow)"/>
+  <rect x="514" y="414" width="66" height="96" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="519" y="419" width="56" height="86" rx="2" fill="#1e293b"/>
+  <path d="M 531 428 L 563 428 L 558 435 L 536 435 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 565 430 L 565 458 L 558 454 L 558 436 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 565 463 L 565 492 L 558 486 L 558 468 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 531 494 L 563 494 L 558 487 L 536 487 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 529 463 L 529 492 L 536 486 L 536 468 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 529 430 L 529 458 L 536 454 L 536 436 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 532 461 L 537 457 L 557 457 L 562 461 L 557 465 L 537 465 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <rect x="586" y="414" width="66" height="96" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="591" y="419" width="56" height="86" rx="2" fill="#1e293b"/>
+  <path d="M 603 428 L 635 428 L 630 435 L 608 435 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 637 430 L 637 458 L 630 454 L 630 436 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 637 463 L 637 492 L 630 486 L 630 468 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 603 494 L 635 494 L 630 487 L 608 487 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 601 463 L 601 492 L 608 486 L 608 468 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 601 430 L 601 458 L 608 454 L 608 436 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <path d="M 604 461 L 609 457 L 629 457 L 634 461 L 629 465 L 609 465 Z" fill="#ef4444" fill-opacity="1" filter="url(#glow)"/>
+  <circle cx="574" cy="503" r="4" fill="#ef4444" filter="url(#glow)"/>
+  <circle cx="646" cy="503" r="4" fill="#ef4444" filter="url(#glow)"/>
+  <line x1="390" y1="132" x2="390" y2="96" stroke="#22d3ee" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="256.0" y="62.0" width="268" height="24" rx="4" fill="#0e7490" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="390.0" y="78.5" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, sans-serif">Gigabyte Boards Only (No-PCI PCIe x1)</text>
+  <line x1="480" y1="605" x2="480" y2="646" stroke="#22d3ee" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="325.0" y="656.0" width="310" height="24" rx="4" fill="#0e7490" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="480.0" y="672.5" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, sans-serif">All Desktop Motherboards (Standard PCI Slot)</text>
+  <line x1="166" y1="406" x2="152" y2="406" stroke="#a855f7" stroke-width="2.5"/>
+  <rect x="8" y="294" width="144" height="196" rx="8" fill="#1e1b4b" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="80" y="316" text-anchor="middle" fill="#e9d5ff" font-size="11" font-weight="800" font-family="system-ui, sans-serif">LPC1 (2.0mm Pitch)</text>
+  <text x="16" y="338" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• 2.0mm Desktop LPC</text>
+  <text x="16" y="356" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• Mini PCIe Adapter</text>
+  <text x="16" y="374" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• Laptop EC-DEBUG/LPC3</text>
+  <text x="16" y="392" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• ASUS DEBUG-CON</text>
+  <text x="16" y="410" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• Apple Board FPC</text>
+  <text x="16" y="442" fill="#fde047" font-size="9" font-weight="700" font-family="system-ui, sans-serif">Use Pin Header OR FPC</text>
+  <text x="16" y="458" fill="#fde047" font-size="9" font-weight="700" font-family="system-ui, sans-serif">on Adapter — NOT both</text>
+  <line x1="800" y1="402" x2="814" y2="402" stroke="#22c55e" stroke-width="2.5"/>
+  <rect x="814" y="284" width="140" height="218" rx="8" fill="#052e16" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="884" y="306" text-anchor="middle" fill="#bbf7d0" font-size="11" font-weight="800" font-family="system-ui, sans-serif">LPC2 (2.54mm Pitch)</text>
+  <text x="822" y="328" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• ASUS COM-DEBUG</text>
+  <text x="822" y="346" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• ASRock UART1</text>
+  <text x="822" y="364" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• MSI JDP / JDP_1</text>
+  <text x="822" y="382" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• Biostar / Advantech</text>
+  <text x="822" y="400" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• Supermicro SPI/P80</text>
+  <text x="822" y="418" fill="#cbd5e1" font-size="9.5" font-family="system-ui, sans-serif">• Classic 2.54mm LPC</text>
+  <text x="822" y="450" fill="#fca5a5" font-size="9" font-weight="700" font-family="system-ui, sans-serif">Intel 1200/AM4 TPM</text>
+  <text x="822" y="466" fill="#fca5a5" font-size="9" font-weight="700" font-family="system-ui, sans-serif">does NOT output POST</text>
+</svg>
